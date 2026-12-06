@@ -24,7 +24,7 @@ pip install pylops
 
 ## الكلمات اللي بتضيفها
 
-**379 عنصراً عربياً** (الدوال: 367، الثوابت: 12).
+**377 عنصراً عربياً** (الدوال: 365، الثوابت: 12).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -171,8 +171,6 @@ pip install pylops
 | `بيلوبس_لينيروبيراتور_لينير_وبيراتور_ماتفيك` | `pylops.linearoperator.LinearOperator.matvec` | دالة |
 | `بيلوبس_لينيروبيراتور_لينير_وبيراتور_ماتمات` | `pylops.linearoperator.LinearOperator.matmat` | دالة |
 | `بيلوبس_لينيروبيراتور_لينير_وبيراتور_يجس` | `pylops.linearoperator.LinearOperator.eigs` | دالة |
-| `بيلوبس_مولتيوبيراتور_مولتي_وبيراتور` | `pylops.multioperator.MultiOperator` | دالة |
-| `بيلوبس_مولتيوبيراتور_مولتي_وبيراتور_أغلق` | `pylops.multioperator.MultiOperator.close` | دالة |
 | `بيلوبس_ميديكال_كت_CT2D` | `pylops.medical.ct.CT2D` | دالة |
 | `بيلوبس_ميديكال_مري_MRI2D` | `pylops.medical.mri.MRI2D` | دالة |
 | `بيلوبس_وافيقبروسيسينج_بليندينج_بليندينج_جمّع` | `pylops.waveeqprocessing.blending.BlendingGroup` | دالة |
