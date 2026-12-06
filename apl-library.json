@@ -1,0 +1,20 @@
+{
+  "name": "pylops",
+  "package": "pylops",
+  "version": "1.0.0",
+  "title": "مكتبة pylops — مكتبة pylops للغة APL للغة APL",
+  "description": "مكتبة pylops للغة APL. كلمات عربية للغة APL تلف حزمة pylops.",
+  "entry": "pylops_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pylops"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pylops"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pylops"
+}
